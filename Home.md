@@ -1,1 +1,1 @@
-# # Welcome to the ProjectOne wiki!
+# Welcome to the ProjectOne wiki!
